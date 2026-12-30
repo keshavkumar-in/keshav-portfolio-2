@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "contentful": "^11.12.10",
-    "next": "^16.4.3",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
@@ -26,13 +26,14 @@
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.13.0",
     "eslint-config-next": "^16.4.3",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   },
   "overrides": {
     "postcss": "^8.5.25",
     "js-yaml": "^5.2.2",
     "sharp": "^0.35.3",
     "follow-redirects": "^1.16.2",
-    "browserlist": "^4.29.5"
+    "browserlist": "^4.29.5",
+    "cross-spawn": "^7.1.1"
   }
 }
